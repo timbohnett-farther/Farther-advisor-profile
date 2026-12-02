@@ -1,7 +1,7 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-11-25T18:53:42Z",
-  "count": 321,
+  "lastChanged": "2026-12-02T06:18:46Z",
+  "count": 327,
   "advisors": [
     {
       "displayName": "Aaron Sheklin",
@@ -2572,6 +2572,32 @@
       "slug": "erik-j-larsen"
     },
     {
+      "displayName": "Ethan Whittaker",
+      "designations": [
+        "CPA",
+        "CFP®"
+      ],
+      "nameAsPublished": "Ethan Whittaker, CPA, CFP®",
+      "title": "Vice President, Wealth Advisor",
+      "email": "ethan.whittaker@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Wilmington",
+      "state": "DE",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/ethan-whittaker",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/e2e2d730f7667d576fd70c354bd142e0130eaa39-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/e2e2d730f7667d576fd70c354bd142e0130eaa39-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/e2e2d730f7667d576fd70c354bd142e0130eaa39-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "BS in Accounting, University of Delaware",
+        "Certified Public Accountant",
+        "CERTIFIED FINANCIAL PLANNER® professional"
+      ],
+      "slug": "ethan-whittaker"
+    },
+    {
       "displayName": "Evan Brockmeier",
       "designations": [],
       "nameAsPublished": "Evan Brockmeier",
@@ -3540,6 +3566,27 @@
       "slug": "jeremy-levinn"
     },
     {
+      "displayName": "Jerry Snyder",
+      "designations": [],
+      "nameAsPublished": "Jerry Snyder",
+      "title": "Senior Vice President, Wealth Advisor",
+      "email": "jerry.snyder@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Malvern",
+      "state": "PA",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/jerry-snyder",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0db98149781c29060e41eb40560cdb467a9be4b5-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0db98149781c29060e41eb40560cdb467a9be4b5-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0db98149781c29060e41eb40560cdb467a9be4b5-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "BBA in Marketing, James Madison University"
+      ],
+      "slug": "jerry-snyder"
+    },
+    {
       "displayName": "Jesse Blom",
       "designations": [
         "CFP®"
@@ -3842,6 +3889,31 @@
         "CFA®, CFP®, AIF®"
       ],
       "slug": "john-marshall"
+    },
+    {
+      "displayName": "John Melasecca III",
+      "designations": [
+        "CFP®"
+      ],
+      "nameAsPublished": "John Melasecca III, CFP®",
+      "title": "Principal, Wealth Advisor",
+      "email": "john.melasecca@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Wilmington",
+      "state": "DE",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/john-melasecca-iii-cfp",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0e60f12a163606e23d721555eaca75c0469907e4-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0e60f12a163606e23d721555eaca75c0469907e4-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0e60f12a163606e23d721555eaca75c0469907e4-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "BA in Business Administration and Finance, Goldey-Beacom College",
+        "CERTIFIED FINANCIAL PLANNER® professional",
+        "National Association of Personal Financial Advisors"
+      ],
+      "slug": "john-melasecca-iii-cfp"
     },
     {
       "displayName": "John Paolini",
@@ -4405,6 +4477,29 @@
         "CERTIFIED FINANCIAL PLANNER® (CFP®)"
       ],
       "slug": "kaden-walsh"
+    },
+    {
+      "displayName": "Karen Malchione",
+      "designations": [
+        "CPA"
+      ],
+      "nameAsPublished": "Karen Malchione, CPA",
+      "title": "Senior Wealth Advisor",
+      "email": "karen.malchione@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Wilmington",
+      "state": "DE",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/karen-malchione",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/26ec9b818a27fca23d56dcfc6078eb466e8f0257-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/26ec9b818a27fca23d56dcfc6078eb466e8f0257-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/26ec9b818a27fca23d56dcfc6078eb466e8f0257-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "Senior Wealth Advisor"
+      ],
+      "slug": "karen-malchione"
     },
     {
       "displayName": "Katie Waters",
@@ -6240,6 +6335,31 @@
       "slug": "raul-berina"
     },
     {
+      "displayName": "Ravi Dattani",
+      "designations": [
+        "CFP®",
+        "CDFA®"
+      ],
+      "nameAsPublished": "Ravi\tDattani, CFP®, CDFA®",
+      "title": "Principal, Wealth Advisor",
+      "email": "ravi.dattani@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Wilmington",
+      "state": "DE",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/ravi-dattani",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/c6a1c7722641317a8807f6b582bdbb6b0309a93f-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/c6a1c7722641317a8807f6b582bdbb6b0309a93f-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/c6a1c7722641317a8807f6b582bdbb6b0309a93f-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "CERTIFIED FINANCIAL PLANNER® professional",
+        "BS in Business Administration, University of Delaware"
+      ],
+      "slug": "ravi-dattani"
+    },
+    {
       "displayName": "Raymond Gin",
       "designations": [],
       "nameAsPublished": "Raymond Gin",
@@ -6559,6 +6679,30 @@
         "CERTIFIED FINANCIAL PLANNER®"
       ],
       "slug": "russell-clifford"
+    },
+    {
+      "displayName": "Ryan Cross",
+      "designations": [
+        "CFP®"
+      ],
+      "nameAsPublished": "Ryan Cross, CFP®",
+      "title": "Principal, Wealth Advisor",
+      "email": "ryan.cross@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Wilmington",
+      "state": "DE",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/ryan-cross",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/18cbd7da2e4f079927a9df65203b780bc5ab335d-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/18cbd7da2e4f079927a9df65203b780bc5ab335d-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/18cbd7da2e4f079927a9df65203b780bc5ab335d-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "CERTIFIED FINANCIAL PLANNER",
+        "B.S. in Business Administration, University of Delaware"
+      ],
+      "slug": "ryan-cross"
     },
     {
       "displayName": "Ryan Gappinger",
