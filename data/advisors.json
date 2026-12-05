@@ -1,7 +1,7 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-02T06:18:46Z",
-  "count": 327,
+  "lastChanged": "2026-12-05T17:36:19Z",
+  "count": 328,
   "advisors": [
     {
       "displayName": "Aaron Sheklin",
@@ -6192,6 +6192,30 @@
       "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/68d0ccfb5f0ad66dd504fe94a2de19c7c3f900e7-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
       "credentials": [],
       "slug": "patrick-golden"
+    },
+    {
+      "displayName": "Patrick Monahan",
+      "designations": [
+        "AIF®"
+      ],
+      "nameAsPublished": "Patrick Monahan, AIF®",
+      "title": "Managing Director, Wealth Advisor",
+      "email": "patrick.w.monahan@gmail.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "St. Louis",
+      "state": "MO",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/patrick-monahan",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/6a813bd8c20cd00413901d537e8756f6fa10ed02-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/6a813bd8c20cd00413901d537e8756f6fa10ed02-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/6a813bd8c20cd00413901d537e8756f6fa10ed02-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "BS in Personal Financial Planning, University of Missouri",
+        "Accredited Investment Fiduciary®"
+      ],
+      "slug": "patrick-monahan"
     },
     {
       "displayName": "Paul Pfeiffer",
