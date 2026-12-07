@@ -1,7 +1,7 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-05T17:36:19Z",
-  "count": 328,
+  "lastChanged": "2026-12-07T22:16:53Z",
+  "count": 329,
   "advisors": [
     {
       "displayName": "Aaron Sheklin",
@@ -6408,6 +6408,30 @@
         "13+ years in Financial Services (Banking, Taxes, Real Estate) experience"
       ],
       "slug": "raymond-gin"
+    },
+    {
+      "displayName": "Raymond Tan",
+      "designations": [
+        "ChFC"
+      ],
+      "nameAsPublished": "Raymond Tan, ChFC",
+      "title": "Principal, Wealth Advisor",
+      "email": "raymond.tan@farther.com",
+      "phone": "+19253854820",
+      "phoneExt": null,
+      "phoneDisplay": "(925) 385-4820",
+      "city": "Scottsdale",
+      "state": "AZ",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/raymond-tan",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/4ff2b50ffc2bf386e486f940dac9870264b36e0c-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/4ff2b50ffc2bf386e486f940dac9870264b36e0c-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/4ff2b50ffc2bf386e486f940dac9870264b36e0c-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "BS in Marketing and Finance from Cal State University, Hayward",
+        "ChFC from the American College of Financial Planning"
+      ],
+      "slug": "raymond-tan"
     },
     {
       "displayName": "Raymond Wilcox",
