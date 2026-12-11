@@ -1,6 +1,6 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-09T23:46:09Z",
+  "lastChanged": "2026-12-11T02:10:54Z",
   "count": 328,
   "advisors": [
     {
@@ -6467,9 +6467,9 @@
       "state": "SC",
       "team": null,
       "profileUrl": "https://www.farther.com/advisor/rex-hammack",
-      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/cff826a6d397e00df9bbbdcfca11f44730bb1659-720x800.png",
-      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/cff826a6d397e00df9bbbdcfca11f44730bb1659-720x800.png?fm=jpg&q=90",
-      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/cff826a6d397e00df9bbbdcfca11f44730bb1659-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0eab28914f9d79f65f7b3d1f0ab6b394b61f8765-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0eab28914f9d79f65f7b3d1f0ab6b394b61f8765-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0eab28914f9d79f65f7b3d1f0ab6b394b61f8765-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
       "credentials": [
         "South Carolina insurance license"
       ],
