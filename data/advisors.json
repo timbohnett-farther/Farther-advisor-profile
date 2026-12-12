@@ -1,6 +1,6 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-11T02:10:54Z",
+  "lastChanged": "2026-12-12T01:59:18Z",
   "count": 328,
   "advisors": [
     {
@@ -1305,11 +1305,7 @@
       "phoneDisplay": "(857) 245-6463",
       "city": "Medfield",
       "state": "MA",
-      "team": {
-        "name": "For Liberty Mutual Employees",
-        "url": "https://www.farther.com/teams/liberty-mutual",
-        "logoUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/ed563ce0409c8b1f2990057b9ee41deb3122a094-580x604.avif"
-      },
+      "team": null,
       "profileUrl": "https://www.farther.com/advisor/chad-rishel",
       "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/ed563ce0409c8b1f2990057b9ee41deb3122a094-580x604.avif",
       "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/ed563ce0409c8b1f2990057b9ee41deb3122a094-580x604.avif?fm=jpg&q=90",
@@ -5770,11 +5766,7 @@
       "phoneDisplay": "(385) 399-9904",
       "city": "Salt Lake City",
       "state": "UT",
-      "team": {
-        "name": "Wealth Planners",
-        "url": "https://www.farther.com/teams/wealth-planners",
-        "logoUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/1157502b2a941c0760bd46dc20b334bbbe241030-580x604.avif"
-      },
+      "team": null,
       "profileUrl": "https://www.farther.com/advisor/mitch-simkins",
       "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/1157502b2a941c0760bd46dc20b334bbbe241030-580x604.avif",
       "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/1157502b2a941c0760bd46dc20b334bbbe241030-580x604.avif?fm=jpg&q=90",
