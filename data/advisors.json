@@ -1,7 +1,7 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-12T01:59:18Z",
-  "count": 328,
+  "lastChanged": "2026-12-15T05:53:12Z",
+  "count": 327,
   "advisors": [
     {
       "displayName": "Aaron Sheklin",
@@ -7954,32 +7954,6 @@
         "CFP®, FINRA 7 and 66, Life Ins CA"
       ],
       "slug": "yuliya-brown"
-    },
-    {
-      "displayName": "Yury Dzhishkariani",
-      "designations": [],
-      "nameAsPublished": "Yury Dzhishkariani",
-      "title": "Associate Vice President, Wealth Advisor",
-      "email": "yury.dzhishkariani@farther.com",
-      "phone": "+15033896111",
-      "phoneExt": null,
-      "phoneDisplay": "(503) 389-6111",
-      "city": "Tigard",
-      "state": "OR",
-      "team": {
-        "name": "Focus Team",
-        "url": "https://www.farther.com/teams/focus-team",
-        "logoUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/08a7cd4443988fc9ce2c9d85cbee083828db9fc4-200x34.svg"
-      },
-      "profileUrl": "https://www.farther.com/advisor/yury-dzhishkariani",
-      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0cf58542ec504d778799f9bc498ae86f1502c89c-720x800.png",
-      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0cf58542ec504d778799f9bc498ae86f1502c89c-720x800.png?fm=jpg&q=90",
-      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/0cf58542ec504d778799f9bc498ae86f1502c89c-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
-      "credentials": [
-        "Securities Industry Essentials",
-        "Life & Health Insurance License, State of Oregon"
-      ],
-      "slug": "yury-dzhishkariani"
     },
     {
       "displayName": "Zac Etoch",
