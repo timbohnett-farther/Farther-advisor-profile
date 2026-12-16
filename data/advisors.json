@@ -1,7 +1,7 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-15T05:53:12Z",
-  "count": 327,
+  "lastChanged": "2026-12-16T03:59:32Z",
+  "count": 328,
   "advisors": [
     {
       "displayName": "Aaron Sheklin",
@@ -5090,6 +5090,33 @@
         "Chartered Financial Analyst®"
       ],
       "slug": "mario-battistini"
+    },
+    {
+      "displayName": "Mark Hoemann",
+      "designations": [
+        "CFP®",
+        "ChFC®",
+        "CEBS"
+      ],
+      "nameAsPublished": "Mark Hoemann, CFP®, ChFC®, CEBS",
+      "title": "Vice President, Wealth Advisor",
+      "email": "mark.hoemann@farther.com",
+      "phone": null,
+      "phoneExt": null,
+      "phoneDisplay": null,
+      "city": "Bellingham",
+      "state": "WA",
+      "team": null,
+      "profileUrl": "https://www.farther.com/advisor/mark-hoemann",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/36ce6a2ae5a9fb7fc76bd8216efead54b194725d-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/36ce6a2ae5a9fb7fc76bd8216efead54b194725d-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/36ce6a2ae5a9fb7fc76bd8216efead54b194725d-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "credentials": [
+        "BA Drury University",
+        "CERTIFIED FINANCIAL PLANNER® ",
+        "Certified Employee Benefit Specialist"
+      ],
+      "slug": "mark-hoemann"
     },
     {
       "displayName": "Mark Manetti",
