@@ -1,6 +1,6 @@
 {
   "about": "Active Farther advisors, pulled nightly from the Sanity CMS behind farther.com.",
-  "lastChanged": "2026-12-16T19:12:59Z",
+  "lastChanged": "2026-12-18T15:29:17Z",
   "count": 322,
   "advisors": [
     {
@@ -268,9 +268,9 @@
       "state": "SC",
       "team": null,
       "profileUrl": "https://www.farther.com/advisor/andrew-hendricks",
-      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/04270d4152f429df5d1c8aab235e230bd859896a-1160x1200.avif",
-      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/04270d4152f429df5d1c8aab235e230bd859896a-1160x1200.avif?fm=jpg&q=90",
-      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/04270d4152f429df5d1c8aab235e230bd859896a-1160x1200.avif?w=600&h=600&fit=crop&fm=jpg&q=85",
+      "headshotUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/4c3b63a7b1699df222994f151944e591ea58147f-720x800.png",
+      "headshotJpgUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/4c3b63a7b1699df222994f151944e591ea58147f-720x800.png?fm=jpg&q=90",
+      "headshotSquareUrl": "https://cdn.sanity.io/images/c4sm4c5k/production/4c3b63a7b1699df222994f151944e591ea58147f-720x800.png?w=600&h=600&fit=crop&fm=jpg&q=85",
       "credentials": [
         "BS in Finance, The College of Charleston",
         "CERTIFIED FINANCIAL PLANNER®"
